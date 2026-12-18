@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: api-config
+  namespace: conference-app
+
+data:
+  ASPNETCORE_ENVIRONMENT: "Production"
+  Mongo__DatabaseName: "ConferenceDB"

@@ -1,0 +1,6 @@
+@ConferenceAttendees.Api_HostAddress = http://localhost:5121
+
+GET {{ConferenceAttendees.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

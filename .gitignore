@@ -1,0 +1,22 @@
+# Build results
+bin/
+obj/
+out/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Local settings - DO NOT PUSH
+appsettings.Development.json
+appsettings.*.json
+!appsettings.json
+
+# Secrets - DO NOT PUSH
+k8s/03-secret.yaml
+
+# OS
+.DS_Store
+Thumbs.db
